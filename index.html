@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدرسه پلاس | مدرسه آنلاین</title>
+<style>
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #f2f6fc;
+  color: #24334d;
+}
+header {
+  background: #173b70;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+header h1 {font-size: 34px;}
+nav {
+  background: #24599b;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+main {
+  padding: 20px;
+  text-align: center;
+}
+.grades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #ddd;
+}
+.card h2 {color: #24599b;}
+button {
+  background: #24599b;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+footer {
+  background: #173b70;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎓 مدرسه پلاس</h1>
+<p>یادگیری آسان، آینده روشن</p>
+<p>مدرسه آنلاین پایه اول تا دوازدهم</p>
+</header>
+
+<nav>
+<a href="#">صفحه اصلی</a>
+<a href="#grades">پایه‌های تحصیلی</a>
+<a href="#about">درباره ما</a>
+</nav>
+
+<main>
+<h2>به مدرسه پلاس خوش آمدید</h2>
+<p>تمام آموزش‌های مدرسه در یک مکان</p>
+
+<h2 id="grades">انتخاب مقطع تحصیلی</h2>
+
+<div class="grades">
+<div class="card">
+<h2>📚 ابتدایی</h2>
+<p>پایه اول تا ششم</p>
+<button>ورود</button>
+</div>
+
+<div class="card">
+<h2>📘 متوسطه اول</h2>
+<p>پایه هفتم تا نهم</p>
+<button>ورود</button>
+</div>
+
+<div class="card">
+<h2>🎓 متوسطه دوم</h2>
+<p>پایه دهم تا دوازدهم</p>
+<button>ورود</button>
+</div>
+</div>
+
+<h2 id="about">درباره مدرسه پلاس</h2>
+<p>آموزش، تمرین و پیشرفت برای همه دانش‌آموزان</p>
+</main>
+
+<footer>
+مدرسه پلاس © 2026
+</footer>
+
+</body>
+</html>
